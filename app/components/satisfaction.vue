@@ -6,11 +6,13 @@
     <div class="pageLayoutPadding">
 
       <div class="content img">
-        <div class="f-spaceGrotesk-400 fs-h2 c-primary">4,3<span class="fs-paragraph c-fadePrimary">/5</span></div>
+        <!-- <div class="f-spaceGrotesk-400 fs-h2 c-primary">4,3<span class="fs-paragraph c-fadePrimary">/5</span></div>
         <div class="subContentImg">
           <NuxtImg src="images/google.png" />
           <span class="c-fadePrimary fs-small f-inter-300">13 Avis clients sur Google</span>
-        </div>
+        </div> -->
+        <p class="c-primary fs-paragraph f-spaceGrotesk-400">Une solution pour vous.</p>
+        <span class="c-fadePrimary fs-subtitle f-inter-300">L’objectif n’est pas de vous créer une landing page ou un site vitrine comme on en voit partout, mais de concevoir un site qui vous ressemble, authentique et fidèle à votre identité.</span>
       </div>
 
       <div class="content text">

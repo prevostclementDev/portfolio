@@ -19,6 +19,10 @@ html {
             @media screen and (max-width : 730px) {
                 padding: 0 30px;
             }
+
+            @media screen and (min-width : 1590px) {
+                padding: 0 120px;
+            }
         }
         .spaceBetweenSection { 
             padding: 60px 0; 

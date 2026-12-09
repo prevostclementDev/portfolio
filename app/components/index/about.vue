@@ -11,7 +11,8 @@
       <div class="innerAbout">
         <CoreTextParagraph>
           <span class="fs-subtitle">
-            Je m’appelle Clément, j’ai 23 ans et, depuis la fin de mes études, je propose mes services en tant qu’indépendant pour concevoir votre site internet. Grâce à ma formation et à mes différentes expériences en alternance, en stage et sur des projets personnels, je peux vous proposer un large éventail de solutions adaptées à vos besoins : création de designs, développement de solutions automatisées et conception de visuels esthétiques.
+            Je m’appelle Clément, j’ai 23 ans et, depuis la fin de mes études, je propose mes services en tant qu’indépendant pour concevoir votre site internet.
+            Grâce à ma formation et à mes différentes expériences en alternance, en stage et sur des projets personnels, je peux vous proposer un large éventail de solutions adaptées à vos besoins : création de designs, développement de solutions automatisées et conception de visuels esthétiques.  
           </span>
           <NuxtLink to="/mes-projets" class="c-primary">Mes réalisations <CoreIconsArrowStrait color="primary" /></NuxtLink>
         </CoreTextParagraph>

@@ -71,14 +71,14 @@ defineProps<Props>()
   }
 
   &__content {
-    max-width: 650px;
+    max-width: 100%;
 
     h2 {
       margin: 20px 0 22px;
     }
 
     p {
-      max-width: 580px;
+      max-width: 100%;
       line-height: 1.6;
     }
   }

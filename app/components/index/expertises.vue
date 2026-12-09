@@ -7,7 +7,7 @@
     
       <div class="topTitle">
         <CoreTextH2 color="primary">Une approche global, avec trois expertises.</CoreTextH2>
-        <CoreTextSubtitle color="secondary">Un interlocuter pour votre projet, du design à la production, je vous accompagne sur l’ensemble de votre projet. </CoreTextSubtitle>
+        <CoreTextSubtitle color="secondary">Un interlocuter pour votre projet, du design à la production, je vous accompagne sur l’ensemble de votre projet.</CoreTextSubtitle>
       </div>
 
       <div class="content">
@@ -15,19 +15,19 @@
           <div class="lineBox">
             <CoreTextH3 color="secondary">Webdesign</CoreTextH3>
           </div>
-          <CoreTextParagraph color="primary"> Des sites modernes, rapides et adaptés à votre activité et à vos objectifs. Ainsi que des solutions pour vous faire gagner du temps et simplifier les tâches répétitives du quotidiens </CoreTextParagraph>
+          <CoreTextParagraph color="primary">Gagnez en visibilité avec un site web moderne et authentique, qui vous ressemble, facile à utiliser et doté d’un parcours utilisateur cohérent avec votre projet et vos ambitions ! Le tout avec un référencement optimisé.</CoreTextParagraph>
         </div>
         <div class="expertise">
           <div class="lineBox">
             <CoreTextH3 color="secondary">Photographie</CoreTextH3>
           </div>
-          <CoreTextParagraph color="primary"> Des sites modernes, rapides et adaptés à votre activité et à vos objectifs. Ainsi que des solutions pour vous faire gagner du temps et simplifier les tâches répétitives du quotidiens </CoreTextParagraph>
+          <CoreTextParagraph color="primary">Besoin de visuels pour votre site web ou vos réseaux sociaux ? Il est possible de réaliser des photos de vos locaux, de vos équipes… Offrez de beaux visuels à votre communication !</CoreTextParagraph>
         </div>
         <div class="expertise">
           <div class="lineBox">
             <CoreTextH3 color="secondary">Développement</CoreTextH3>
           </div>
-          <CoreTextParagraph color="primary"> Des sites modernes, rapides et adaptés à votre activité et à vos objectifs. Ainsi que des solutions pour vous faire gagner du temps et simplifier les tâches répétitives du quotidiens </CoreTextParagraph>
+          <CoreTextParagraph color="primary">Automatisation de tâches répétitives, développement de solutions sur mesure, sites e-commerce… Je développe des solutions efficaces. À travers le développement, mon objectif est de comprendre votre contexte métier afin de vous proposer des solutions qui vous facilitent certaines tâches au quotidien.</CoreTextParagraph>
         </div>
       </div>
 
@@ -63,6 +63,11 @@
 
     .expertise {
       margin: 16px 0;
+
+        p {
+          max-width: 60%;
+
+        }
 
       .lineBox {
         position: relative;

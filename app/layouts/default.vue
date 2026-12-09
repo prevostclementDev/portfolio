@@ -51,35 +51,37 @@ onBeforeUnmount(() => {
   <div>
     <div id="navbar" ref="navbar" :class="{ 'menu-open': menuOpen }" @keydown.esc="closeMenuAndFocus">
       <div ref="bg" class="navbar-bg bg-white"></div>
-      <CoreLogo color="primary" :with-subtitle="false" />
-      <button
-        ref="menuToggle"
-        class="navbarToggle"
-        type="button"
-        aria-controls="primary-navigation"
-        :aria-expanded="menuOpen"
-        :aria-label="menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'"
-        @click="toggleMenu"
-      >
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <nav id="primary-navigation" aria-label="Navigation principale" @click="closeMenu">
-        <ul class="f-inter-400">
-          <li><NuxtLink class="animatedLink" to="/#expertises">Expertises</NuxtLink></li>
-          <li><NuxtLink class="animatedLink" to="/mes-projets">Réalisations</NuxtLink></li>
-          <li><NuxtLink class="animatedLink" to="/#about">À propos</NuxtLink></li>
-          <li>
-            <CoreButton
-              text="Parlons de votre projet"
-              :style="'primary'"
-              icon="arrowUp"
-              link="/prendre-contact"
-            />
-          </li>
-        </ul>
-      </nav>
+      <div class="pageLayoutPadding">
+        <CoreLogo color="primary" :with-subtitle="false" />
+        <button
+          ref="menuToggle"
+          class="navbarToggle"
+          type="button"
+          aria-controls="primary-navigation"
+          :aria-expanded="menuOpen"
+          :aria-label="menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'"
+          @click="toggleMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="primary-navigation" aria-label="Navigation principale" @click="closeMenu">
+          <ul class="f-inter-400">
+            <li><NuxtLink class="animatedLink" to="/#expertises">Expertises</NuxtLink></li>
+            <li><NuxtLink class="animatedLink" to="/mes-projets">Réalisations</NuxtLink></li>
+            <li><NuxtLink class="animatedLink" to="/#about">À propos</NuxtLink></li>
+            <li>
+              <CoreButton
+                text="Parlons de votre projet"
+                :style="'primary'"
+                icon="arrowUp"
+                link="/prendre-contact"
+              />
+            </li>
+          </ul>
+        </nav>
+      </div>
     </div>
     <main id="main-content">
       <slot />
@@ -146,11 +148,21 @@ onBeforeUnmount(() => {
 @import '~/assets/styles/portable.scss';
 
 #navbar {
-  padding: 14px 26px;
+  padding: 14px 0;
   position: fixed;
   top: 0;
   left: 0;
   z-index: 9999;
+
+  .pageLayoutPadding {
+    @include flex(12px, space-between);
+    width: 100%;
+
+    @media screen and (max-width: 470px) {
+      padding: 0 8px;
+    }
+
+  }
 
   @include flex(12px, space-between);
   width: 100%;

@@ -25,12 +25,15 @@ defineProps<Props>()
     <figure id="site-preview-image" class="projectWebsite__image">
       <img :src="project.image" :alt="project.imageAlt" loading="eager">
     </figure>
-    <CoreButton
-      :text="project.buttonText"
-      :style="'primary'"
-      :link="project.buttonLink"
-      icon="arrowUp"
-    />
+
+    <div class="projectWebsite__button">
+      <CoreButton
+        :text="project.buttonText"
+        :style="'primary'"
+        :link="project.buttonLink"
+        icon="arrowUp"
+      />
+    </div>
   </section>
 </template>
 
@@ -40,6 +43,12 @@ defineProps<Props>()
 .projectWebsite {
   padding-top: 92px;
   padding-bottom: 82px;
+
+  &__button {
+    margin-top: 48px;
+    @include flex(72px, center, center, row, nowrap);
+
+  }
 
   &__heading {
     @include flex(72px, space-between, flex-end, row, nowrap);

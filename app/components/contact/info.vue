@@ -13,7 +13,7 @@
         </span>
       </CoreTextH1>
       <CoreTextParagraph color="white">
-        Un premier contact d’environ 30min pour discuter de votre projet. à l’issu de cet échange je vous transmet une proposition. C’est simple et gratuit.
+        Un premier échange d’environ 30 minutes pour discuter de votre projet. À l’issue de cet échange, je vous transmets une proposition. C’est simple et gratuit !
       </CoreTextParagraph>
     </div>
 

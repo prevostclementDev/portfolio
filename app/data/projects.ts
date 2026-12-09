@@ -9,7 +9,7 @@ export const projects = {
     relatedTitle: ['Spéléo Club', 'd’Annecy'],
     previewDescription: 'Projet de développement',
     listDescription: 'Développement sur mesure, photographie, webdesign',
-    relatedCategory: 'DÉVELOPPEMENT WEB · PROJET DE DÉVELOPPEMENT',
+    relatedCategory: 'PROJET DE DÉVELOPPEMENT',
     tags: ['Développement web'],
     previewImage: '/images/projets/sca.png',
     previewImageAlt: 'Spéléo Club d’Annecy en exploration',
@@ -26,20 +26,21 @@ export const projects = {
     link: '/projet/speleo-club-annecy',
     presentation: {
       hero: {
-        label: 'PROJET · SPÉLÉO CLUB D’ANNECY',
+        label: 'PROJET',
         title: ['Spéléo Club', 'd’Annecy'],
-        description: 'Un site à l’image du club et de ses aventures, pensé pour présenter ses activités, faciliter la préparation des sorties et partager la passion de la spéléologie.',
+        description: 'Création d’un visuel moderne et attractif pour la vitrine du club, ainsi que développement de solutions sur mesure.',
         image: '/images/projets/details/sca1.png',
         imageAlt: 'Les membres du Spéléo Club d’Annecy en exploration'
       },
       overview: {
-        kicker: 'UN NOUVEAU TERRAIN DE RENCONTRE',
+        kicker: '',
         title: 'Modernisation du site',
-        description: 'Le site du club fait peau neuve. La nouvelle présentation donne plus de place aux sorties et à la vie associative, tout en guidant les visiteurs vers les informations dont ils ont besoin pour découvrir la spéléologie et rejoindre le club.',
+        description: 'Étant membre du club, nous avons décidé de revoir son identité graphique et de moderniser son site web. L’objectif du projet était également d’intégrer des solutions de développement sur mesure afin de faciliter la gestion et l’organisation des sorties du club, ainsi que la publication de leurs comptes rendus. J’ai également développé un intranet sur mesure permettant aux adhérents du club de suivre les différentes actualités et informations liées à la vie du club. Seul le logo existait avant le projet : je n’y ai apporté aucune modification.',
         details: [
-          { label: 'Client', value: 'Spéléo Club d’Annecy' },
-          { label: 'Mission', value: 'Modernisation du site internet' },
-          { label: 'Expertises', value: 'Développement web · Webdesign · Photographie' }
+          { label: 'Projet', value: 'Spéléo Club d’Annecy' },
+          { label: 'Cadre', value: 'Modernisation du site internet' },
+          { label: 'Périmètre', value: 'Développement web · Webdesign · Photographie' },
+          { label: 'Territoire', value: 'Annecy Haute-savoie' },
         ]
       },
       approach: {
@@ -48,15 +49,15 @@ export const projects = {
         items: [
           {
             title: 'Arborescence',
-            description: 'Un parcours clair pour retrouver rapidement les informations essentielles du club.'
+            description: 'Une navigation courte, des portes d’entrée claires : découvrir le club, comprendre la pratique et préparer un premier contact rapidement. Parce que c’est ça, la spéléologie : du partage et de la communication.'
           },
           {
             title: 'Organisation des sorties, facilitée',
-            description: 'Les sorties et les informations pratiques trouvent leur place au cœur du site.'
+            description: 'Développement sur mesure sous WordPress pour proposer une solution parfaitement adaptée aux besoins exprimés, avec un accès à un intranet dédié à l’ensemble des membres du club.'
           },
           {
             title: 'Image',
-            description: 'Des images réalisées pendant les journées portes ouvertes pour mettre en valeur le site internet.'
+            description: 'Des photos prises lors des journées portes ouvertes pour mettre en valeur le site internet. Cela permet de visualiser concrètement les activités du club et de lui offrir une identité forte !'
           }
         ],
         deliverables: [
@@ -72,7 +73,7 @@ export const projects = {
         image: '/images/projets/details/sca2.png',
         imageAlt: 'Aperçu de la page d’accueil du site du Spéléo Club d’Annecy',
         buttonText: 'Voir le site',
-        buttonLink: '#site-preview-image'
+        buttonLink: 'test-sca.clementprevost.fr'
       }
     }
   },
@@ -101,53 +102,54 @@ export const projects = {
     link: '/projet/veronique-prevost-sophrologie',
     presentation: {
       hero: {
-        label: 'PROJET · VÉRONIQUE PRÉVOST SOPHROLOGUE',
+        label: 'PROJET',
         title: ['Véronique Prévost', 'Sophrologue'],
         description: 'Un univers digital doux et accueillant pour présenter l’accompagnement de Véronique, sa pratique de la sophrologie et les différentes façons de prendre rendez-vous.',
         image: '/images/projets/details/sophrologie1.png',
         imageAlt: 'Carte de visite de Véronique Prévost, sophrologue'
       },
       overview: {
-        kicker: 'UNE PRÉSENCE À SON IMAGE',
-        title: 'Un espace pour se recentrer',
-        description: 'De l’identité visuelle aux premiers échanges en ligne, le projet cherche à créer une présence claire et rassurante. Les informations sont organisées pour permettre aux visiteurs de découvrir la sophrologie, de comprendre l’accompagnement proposé et de contacter Véronique simplement.',
+        kicker: '',
+        title: 'Modernisation du site',
+        description: 'Un site vieillissant, basé sur une technologie coûteuse à long terme. Véronique Prévost a choisi de changer de technologie et de moderniser visuellement son site internet, tout en conservant le référencement acquis au fil des années.  À partir de son identité visuelle, nous avons créé un webdesign moderne et réalisé des photos pour illustrer le site. Avec un petit bonus : il est désormais plus simple pour elle de gérer ses rendez-vous et de recevoir les demandes de contact !',
         details: [
-          { label: 'Cliente', value: 'Véronique Prévost' },
-          { label: 'Mission', value: 'Photographie et création du site vitrine' },
-          { label: 'Expertises', value: 'Photographie · Webdesign · Développement web' }
+          { label: 'Projet', value: 'Véronique Prévost' },
+          { label: 'Cadre', value: 'Photographie et création du site vitrine' },
+          { label: 'Expertises', value: 'Photographie · Webdesign · Développement web' },
+          { label: 'Territoire', value: 'Chablais Haute-Savoie' }
         ]
       },
       approach: {
-        title: ['Une approche', 'tout en douceur.'],
-        description: 'Une identité lumineuse, des mots accessibles et des images chaleureuses accompagnent le visiteur sans surcharger son expérience.',
+        title: ['Naturel et spontanée'],
+        description: 'Garder l’ADN même de la sophrologie dans un design simple',
         items: [
           {
-            title: 'Une identité apaisante',
-            description: 'Des couleurs douces et des formes organiques évoquent le calme et la respiration.'
+            title: 'Design',
+            description: 'Un design qui correspond réellement à un univers précis et qui propose un regard plus simple sur la sophrologie : c’est l’objectif de cette approche graphique.'
           },
           {
-            title: 'Une pratique expliquée simplement',
-            description: 'Les contenus présentent la sophrologie et les séances avec clarté, sans jargon.'
+            title: 'Référencement',
+            description: 'Conserver et améliorer le référencement afin de continuer à gagner en visibilité et d’accroître le nombre de rendez-vous.'
           },
           {
-            title: 'Une rencontre facilitée',
-            description: 'Les informations pratiques et les moyens de contact restent faciles à retrouver.'
+            title: 'Image',
+            description: 'Shooting photo d’une demi-journée dans un cabinet très cocooning, afin de transmettre l’ambiance chaleureuse et vivante du lieu. Réalisation également d’un portrait pour offrir une présentation sincère et authentique.'
           }
         ],
         deliverables: [
-          'Photographie',
-          'Identité visuelle',
-          'Site vitrine',
-          'Prise de contact'
+          'Développement',
+          'Webdesign',
+          'SEO',
+          'Photographie'
         ]
       },
       website: {
-        title: ['Revenir à soi', 'à son rythme.'],
+        title: ['Une accroche aéré et simple'],
         description: 'Une expérience simple et chaleureuse pour découvrir la sophrologie et faire le premier pas vers un accompagnement.',
         image: '/images/projets/details/sophrologie2.png',
         imageAlt: 'Aperçu du site web de Véronique Prévost Sophrologue',
         buttonText: 'Voir le site',
-        buttonLink: '#site-preview-image'
+        buttonLink: 'https://www.verosophrologie74.com/'
       }
     }
   }
